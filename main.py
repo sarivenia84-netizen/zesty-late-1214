@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-ENTRY_LINE = "Sorry I'm late. A raccoon opened a Honda in the parking lot and I had to see how it ended."
+ENTRY_LINE = "Sorry I'm late — my keys were in my hand the whole time, and I owed them an apology before I could leave."
 OUTPUT_FILE = Path("/output/entry.txt")
 
 
